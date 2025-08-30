@@ -23,7 +23,7 @@ const initSlider = function () {
   });
 
   slide.addEventListener('touchmove', e => {
-    e.preventDefault();
+    // e.preventDefault();
     currentX = e.touches[0].clientX;
   });
   // slide.addEventListener('touchend', () => {
